@@ -150,7 +150,7 @@ Transform:
   m_GameObject: {fileID: 842345890}
   serializedVersion: 2
   m_LocalRotation: {x: 0.57832444, y: -0, z: -0, w: 0.81580687}
-  m_LocalPosition: {x: 6.3555365, y: 31.35, z: 1.6466732}
+  m_LocalPosition: {x: -1.78, y: 23.02, z: -5.98}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -268,9 +268,11 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1052093973}
+  - component: {fileID: 1052093975}
+  - component: {fileID: 1052093974}
   m_Layer: 0
   m_Name: player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -284,7 +286,7 @@ Transform:
   m_GameObject: {fileID: 1052093972}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.3555365, y: -8.33, z: -6.556673}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -292,6 +294,55 @@ Transform:
   - {fileID: 842345891}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!143 &1052093974
+CharacterController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1052093972}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Height: 1.79
+  m_Radius: 0.68
+  m_SlopeLimit: 45
+  m_StepOffset: 0.3
+  m_SkinWidth: 0.08
+  m_MinMoveDistance: 0.001
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1052093975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1052093972}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c09ff72e432d114e95684f1f46894e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  identityName: tommy
+  movementSpeed: 5
+  rotationSpeed: 15
+  gravity: -19.62
+  jumpHeight: 1.5
+  interactRange: 2
+  interactableLayer:
+    m_Bits: 0
+  controller: {fileID: 0}
+  velocity: {x: 0, y: 0, z: 0}
+  isGrounded: 0
 --- !u!1 &1676922268
 GameObject:
   m_ObjectHideFlags: 0
@@ -496,7 +547,7 @@ Transform:
   m_GameObject: {fileID: 1864710733}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.41, z: 0}
   m_LocalScale: {x: 53.318, y: 1, z: 37.039}
   m_ConstrainProportionsScale: 0
   m_Children: []
